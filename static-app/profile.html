@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -16,44 +15,62 @@
 
     <main class="page-main">
 
-        <section class="profile-card">
+        <nav class="tabs">
+            <button class="tab-button is-active" data-target="#tab-profile">Профиль</button>
+            <button class="tab-button" data-target="#tab-grades">Оценки</button>
+            <button class="tab-button" data-target="#tab-about">О себе</button>
+        </nav>
 
-            <div class="profile-card__avatar">
-                <img src="img/avatar.png"
-                     alt="фото профиля">
-            </div>
+        <section id="tab-profile" class="tab-panel">
 
-            <div class="profile-card__info">
+            <section class="profile-card">
 
-                <h2>Профиль</h2>
-
-                <div class="profile-field">
-                    <span class="profile-field__label">ФИО</span>
-                    <span class="profile-field__value">Тельнова Арина</span>
+                <div class="profile-card__avatar">
+                    <img src="img/avatar.png" alt="Фото профиля">
                 </div>
 
-                <div class="profile-field">
-                    <span class="profile-field__label">Логин</span>
-                    <span class="profile-field__value">demo</span>
+                <div class="profile-card__info">
+
+                    <h2>Профиль</h2>
+
+                    <div class="profile-field">
+                        <span class="profile-field__label">ФИО</span>
+                        <span class="profile-field__value">Тельнова Арина</span>
+                    </div>
+
+                    <div class="profile-field">
+                        <span class="profile-field__label">Логин</span>
+                        <span class="profile-field__value">demo</span>
+                    </div>
+
+                    <div class="profile-field">
+                        <span class="profile-field__label">ID пользователя</span>
+                        <span class="profile-field__value">1</span>
+                    </div>
+
+                    <div class="profile-field">
+                        <span class="profile-field__label">Группа</span>
+                        <span class="profile-field__value">ИСТ-252т</span>
+                    </div>
+
+                    <div class="profile-field">
+                        <span class="profile-field__label">Email</span>
+                        <span class="profile-field__value">arina@example.edu</span>
+                    </div>
+
                 </div>
 
-                <div class="profile-field">
-                    <span class="profile-field__label">ID пользователя</span>
-                    <span class="profile-field__value">1</span>
-                </div>
+            </section>
 
-                <div class="profile-field">
-                    <span class="profile-field__label">Группа</span>
-                    <span class="profile-field__value">ИСТ-252т</span>
-                </div>
+        </section>
 
-                <div class="profile-field">
-                    <span class="profile-field__label">Email</span>
-                    <span class="profile-field__value">arina@example.edu</span>
-                </div>
+        <section id="tab-grades" class="tab-panel is-hidden">
+            <ul id="grades-list"></ul>
+        </section>
 
-            </div>
-
+        <section id="tab-about" class="tab-panel is-hidden">
+            <h2>О себе</h2>
+            <p>Студентка группы ИСТ-252т. Изучаю разработку пользовательских интерфейсов.</p>
         </section>
 
     </main>
