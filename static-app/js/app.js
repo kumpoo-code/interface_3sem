@@ -14,7 +14,9 @@ const grades = [
     { subject: "Проектирование интерфейсов", semester: 3, grade: 5 },
     { subject: "Базы данных. Теоретические основы", semester: 3, grade: 4 },
     { subject: "Численные методы", semester: 2, grade: 4 },
-    { subject: "Математика", semester: 2, grade: 3 }
+    { subject: "Математика", semester: 2, grade: 3 },
+    { subject: "Разработка пользовательского интерфейса", semester: 4, grade: 5 },
+    { subject: "ООП", semester: 4, grade: 4 }
 ];
 
 function getGradesBySemester(grades, semester) {
@@ -72,7 +74,7 @@ console.log("getAverageGradeBySemester(grades, 3):", getAverageGradeBySemester(g
 
 console.log("getBestSubject(grades):", getBestSubject(grades));
 
-console.log("getAverageGradeByYear(grades, [2, 3]):", getAverageGradeByYear(grades, [2, 3]));
+console.log("getAverageGradeByYear(grades, [3, 4]):", getAverageGradeByYear(grades, [3, 4]));
 
 // 4 лаба
 const form = document.querySelector(".login-form");
@@ -121,3 +123,4 @@ if (list) {
         list.appendChild(item);
     });
 }
+
